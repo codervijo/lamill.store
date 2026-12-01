@@ -386,7 +386,7 @@ export const collections: Collection[] = [
     hub: "/kids/bible-coloring-pages/easter/",
     blurb: "Easter Bible coloring pages, from Palm Sunday and the Last Supper to the empty tomb and Jesus risen.",
     icon: Flower2,
-    cards: ["jesus-rides-into-jerusalem", "jesus-washes-the-disciples-feet", "the-last-supper", "jesus-prays-in-the-garden", "jesus-on-the-cross", "the-empty-tomb", "jesus-appears-to-mary", "easter-lilies-and-the-empty-cross"],
+    cards: ["mary-anoints-jesus", "easy-donkey-and-palms", "jesus-rides-into-jerusalem", "children-shout-hosanna", "jesus-washes-the-disciples-feet", "the-last-supper", "jesus-prays-in-the-garden", "simon-carries-the-cross", "jesus-on-the-cross", "the-empty-tomb", "easy-empty-tomb", "jesus-appears-to-mary", "road-to-emmaus", "jesus-and-thomas", "breakfast-on-the-beach", "easter-lilies-and-the-empty-cross"],
     printables: [
       {
         id: "feet", slug: "jesus-washes-the-disciples-feet", title: "Jesus Washes His Friends’ Feet Coloring Page", passage: "John 13",
@@ -418,6 +418,46 @@ export const collections: Collection[] = [
         blurb: "An empty cross on a hill at sunrise with three big Easter lilies and a butterfly, simple enough for preschoolers.",
         preview: "/printables/easter-lilies-and-the-empty-cross.webp", file: "/printables/easter-lilies-and-the-empty-cross.png", pdf: "/printables/easter-lilies-and-the-empty-cross.pdf", width: 1024, height: 1536,
       },
+      {
+        id: "mary-anoints-jesus", slug: "mary-anoints-jesus", title: "Mary Pours Perfume on Jesus’ Feet Coloring Page", passage: "John 12",
+        blurb: "Mary kneels and pours perfume from a jar onto Jesus’ feet as he sits with his friends.",
+        preview: "/printables/mary-anoints-jesus.webp", file: "/printables/mary-anoints-jesus.png", pdf: "/printables/mary-anoints-jesus.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "easy-donkey-and-palms", slug: "easy-donkey-and-palms", title: "Easy Palm Sunday Donkey Coloring Page", passage: "Matthew 21",
+        blurb: "A cute little donkey with two big palm branches, simple enough for preschoolers.",
+        preview: "/printables/easy-donkey-and-palms.webp", file: "/printables/easy-donkey-and-palms.png", pdf: "/printables/easy-donkey-and-palms.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "children-shout-hosanna", slug: "children-shout-hosanna", title: "Children Shout Hosanna Coloring Page", passage: "Matthew 21",
+        blurb: "Children wave palm branches and cheer for Jesus in the temple courtyard.",
+        preview: "/printables/children-shout-hosanna.webp", file: "/printables/children-shout-hosanna.png", pdf: "/printables/children-shout-hosanna.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "simon-carries-the-cross", slug: "simon-carries-the-cross", title: "Simon Helps Carry the Cross Coloring Page", passage: "Luke 23",
+        blurb: "Simon helps carry the wooden cross beam along the road as Jesus walks beside him.",
+        preview: "/printables/simon-carries-the-cross.webp", file: "/printables/simon-carries-the-cross.png", pdf: "/printables/simon-carries-the-cross.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "easy-empty-tomb", slug: "easy-empty-tomb", title: "Easy Empty Tomb Coloring Page", passage: "Matthew 28",
+        blurb: "The open tomb with the stone rolled away at sunrise, simple enough for preschoolers.",
+        preview: "/printables/easy-empty-tomb.webp", file: "/printables/easy-empty-tomb.png", pdf: "/printables/easy-empty-tomb.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "road-to-emmaus", slug: "road-to-emmaus", title: "The Road to Emmaus Coloring Page", passage: "Luke 24",
+        blurb: "Jesus walks and talks with two friends on the road to Emmaus at sunset.",
+        preview: "/printables/road-to-emmaus.webp", file: "/printables/road-to-emmaus.png", pdf: "/printables/road-to-emmaus.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "jesus-and-thomas", slug: "jesus-and-thomas", title: "Jesus and Thomas Coloring Page", passage: "John 20",
+        blurb: "Jesus shows his hands to Thomas, who kneels in amazement.",
+        preview: "/printables/jesus-and-thomas.webp", file: "/printables/jesus-and-thomas.png", pdf: "/printables/jesus-and-thomas.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "breakfast-on-the-beach", slug: "breakfast-on-the-beach", title: "Breakfast on the Beach Coloring Page", passage: "John 21",
+        blurb: "Jesus cooks fish over a fire on the beach as his friends bring their boat ashore.",
+        preview: "/printables/breakfast-on-the-beach.webp", file: "/printables/breakfast-on-the-beach.png", pdf: "/printables/breakfast-on-the-beach.pdf", width: 1024, height: 1536,
+      },
     ],
   },
   {
@@ -427,7 +467,7 @@ export const collections: Collection[] = [
     hub: "/kids/jesus-coloring-pages/",
     blurb: "Welcoming children, calling the fishermen, teaching on the hill, healing and calming the storm.",
     icon: Heart,
-    cards: ["jesus-with-open-arms", "jesus-blesses-the-children", "preschool-jesus-and-the-lamb", "jesus-is-baptized", "jesus-and-the-fishermen", "sermon-on-the-mount", "jesus-calms-the-storm", "jesus-walks-on-water", "jesus-feeds-the-five-thousand", "jesus-heals-a-little-girl", "jesus-heals-the-blind-man", "the-lost-sheep"],
+    cards: ["jesus-smiling", "jesus-hugs-a-child", "jesus-with-open-arms", "preschool-jesus-and-the-lamb", "the-nativity", "jesus-as-a-boy-in-the-temple", "jesus-is-baptized", "jesus-and-the-fishermen", "wedding-at-cana", "woman-at-the-well", "sermon-on-the-mount", "mary-and-martha", "jesus-calms-the-storm", "jesus-walks-on-water", "jesus-feeds-the-five-thousand", "jesus-heals-the-paralyzed-man", "jesus-heals-a-little-girl", "ten-lepers", "jesus-heals-the-blind-man", "zacchaeus-in-the-tree", "jesus-blesses-the-children", "children-of-the-world", "the-good-shepherd", "the-lost-sheep", "jesus-prays-on-the-mountain", "jesus-goes-up-to-heaven", "jesus-knocks-at-the-door"],
     printables: [
       {
         id: "arms", slug: "jesus-with-open-arms", title: "Jesus with Open Arms Coloring Page", passage: "Matthew 11:28",
@@ -448,6 +488,66 @@ export const collections: Collection[] = [
         id: "jairus", slug: "jesus-heals-a-little-girl", title: "Jesus Heals a Little Girl Coloring Page", passage: "Mark 5",
         blurb: "Jesus takes a little girl by the hand and she sits up in bed, smiling, while her mother and father look on.",
         preview: "/printables/jesus-heals-a-little-girl.webp", file: "/printables/jesus-heals-a-little-girl.png", pdf: "/printables/jesus-heals-a-little-girl.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "jesus-smiling", slug: "jesus-smiling", title: "Smiling Jesus Coloring Page", passage: "Matthew 19:14",
+        blurb: "A big friendly portrait of Jesus smiling, simple enough for preschoolers.",
+        preview: "/printables/jesus-smiling.webp", file: "/printables/jesus-smiling.png", pdf: "/printables/jesus-smiling.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "jesus-hugs-a-child", slug: "jesus-hugs-a-child", title: "Jesus Hugs a Child Coloring Page", passage: "Mark 10:16",
+        blurb: "Jesus kneels to give a small child a warm hug, one big simple picture for little ones.",
+        preview: "/printables/jesus-hugs-a-child.webp", file: "/printables/jesus-hugs-a-child.png", pdf: "/printables/jesus-hugs-a-child.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "wedding-at-cana", slug: "wedding-at-cana", title: "The Wedding at Cana Coloring Page", passage: "John 2",
+        blurb: "At a wedding party, servants pour from big stone jars as Jesus turns water into wine.",
+        preview: "/printables/wedding-at-cana.webp", file: "/printables/wedding-at-cana.png", pdf: "/printables/wedding-at-cana.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "woman-at-the-well", slug: "woman-at-the-well", title: "Jesus and the Woman at the Well Coloring Page", passage: "John 4",
+        blurb: "Jesus sits by a well and talks kindly with a woman holding a water jar.",
+        preview: "/printables/woman-at-the-well.webp", file: "/printables/woman-at-the-well.png", pdf: "/printables/woman-at-the-well.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "mary-and-martha", slug: "mary-and-martha", title: "Mary and Martha Coloring Page", passage: "Luke 10",
+        blurb: "Mary listens at Jesus’ feet while Martha stands in the kitchen doorway.",
+        preview: "/printables/mary-and-martha.webp", file: "/printables/mary-and-martha.png", pdf: "/printables/mary-and-martha.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "jesus-heals-the-paralyzed-man", slug: "jesus-heals-the-paralyzed-man", title: "Friends Lower a Man Through the Roof Coloring Page", passage: "Mark 2",
+        blurb: "Four friends lower a man on a mat through the roof so Jesus can heal him.",
+        preview: "/printables/jesus-heals-the-paralyzed-man.webp", file: "/printables/jesus-heals-the-paralyzed-man.png", pdf: "/printables/jesus-heals-the-paralyzed-man.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "ten-lepers", slug: "ten-lepers", title: "Jesus Heals Ten Men Coloring Page", passage: "Luke 17",
+        blurb: "Ten men are healed, and one turns back and kneels to thank Jesus.",
+        preview: "/printables/ten-lepers.webp", file: "/printables/ten-lepers.png", pdf: "/printables/ten-lepers.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "children-of-the-world", slug: "children-of-the-world", title: "Jesus Loves the Children of the World Coloring Page", passage: "Matthew 18",
+        blurb: "Jesus with happy children from many countries holding hands around him.",
+        preview: "/printables/children-of-the-world.webp", file: "/printables/children-of-the-world.png", pdf: "/printables/children-of-the-world.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "the-good-shepherd", slug: "the-good-shepherd", title: "The Good Shepherd Coloring Page", passage: "John 10",
+        blurb: "Jesus the Good Shepherd leads his sheep through a green valley by a stream.",
+        preview: "/printables/the-good-shepherd.webp", file: "/printables/the-good-shepherd.png", pdf: "/printables/the-good-shepherd.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "jesus-prays-on-the-mountain", slug: "jesus-prays-on-the-mountain", title: "Jesus Prays on the Mountain Coloring Page", passage: "Luke 6",
+        blurb: "Jesus kneels to pray on a mountaintop at sunrise.",
+        preview: "/printables/jesus-prays-on-the-mountain.webp", file: "/printables/jesus-prays-on-the-mountain.png", pdf: "/printables/jesus-prays-on-the-mountain.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "jesus-goes-up-to-heaven", slug: "jesus-goes-up-to-heaven", title: "Jesus Goes Up to Heaven Coloring Page", passage: "Acts 1",
+        blurb: "Jesus rises into the clouds, blessing his friends as they look up from the hill.",
+        preview: "/printables/jesus-goes-up-to-heaven.webp", file: "/printables/jesus-goes-up-to-heaven.png", pdf: "/printables/jesus-goes-up-to-heaven.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "jesus-knocks-at-the-door", slug: "jesus-knocks-at-the-door", title: "Jesus Knocks at the Door Coloring Page", passage: "Revelation 3:20",
+        blurb: "Jesus knocks at a cottage door, holding a lantern.",
+        preview: "/printables/jesus-knocks-at-the-door.webp", file: "/printables/jesus-knocks-at-the-door.png", pdf: "/printables/jesus-knocks-at-the-door.pdf", width: 1024, height: 1536,
       },
     ],
   },

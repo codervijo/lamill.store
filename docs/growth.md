@@ -457,3 +457,23 @@ Jesus hub 536 / 12.
 on links (little correlation below 100K visits) or on a commercial operation (display ads pay for
 volume but don't explain rank). Do-more / do-less list: `AI_AGENTS.md` § Content strategy.
 Monetization deferred until impressions and clicks are up (operator 2026-11-30).
+
+## 2026-11-30 — v3.D: seasonal hubs deepened
+
+**Status:** active · **Review:** with v3.B (2026-12-28, 2027-01-31) and v3.C (2027-02-28)
+
+**Change:** applying the competitor analysis (same day): mitten, hot cocoa, polar bear and
+penguin hubs 7 → 27 designs each (20 new each: 7 easy, 7 medium, 6 detailed, incl. "realistic"
+and "kawaii/cute" pages that match Google's related searches); Easter 8 → 16 pages (8 new, incl.
+3 easy); Jesus 12 → 27 (12 new + 3 existing pages as cards). Hub text rewritten: 600–800 words
+on the page (was ~340–540), 5 sections + 4–5 FAQs. 100 imagemill designs ≈ $1.10, no redos.
+
+**Hypothesis:** pictures per subject page is the gap to the middle tier (ranking pages carry
+28–80 pictures); at 27 the hubs are inside that range and should gain image and web impressions
+on the subject term and its easy/cute/realistic variants.
+
+**Measure:** per hub, GSC web + image impressions and average position before/after; long-tail
+queries containing easy / cute / realistic / template.
+
+**Result:** *(fill on review day)*
+**Learning:** *(fill on review day)*

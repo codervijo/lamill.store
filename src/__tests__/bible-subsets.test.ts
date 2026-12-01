@@ -18,7 +18,7 @@ describe("Bible sub-hubs", () => {
     expect(subsets.map((c) => c.id)).toEqual(["verses", "preschool", "characters", "books", "easter", "jesus"]);
     for (const c of subsets) {
       expect(c.printables.length, c.id).toBeGreaterThanOrEqual(c.cards ? 4 : 6);
-      expect(c.printables.length, c.id).toBeLessThanOrEqual(c.cards ? 8 : 6);
+      expect(c.printables.length, c.id).toBeLessThanOrEqual(c.cards ? 30 : 6); // v3.D: card hubs grow
       expect(existsSync(join(root, "src/pages", `${c.hub!.replace(/\/$/, "")}.astro`)), c.hub).toBe(true);
       expect(sets[c.set!], c.id).toEqual(hubCards(c).map((p) => stem(p.pdf!)));
     }

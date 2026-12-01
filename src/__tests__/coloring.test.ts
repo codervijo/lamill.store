@@ -32,10 +32,10 @@ describe("theme coloring collections", () => {
     }
   });
 
-  it("each collection has 6–8 designs with webp, png and pdf", () => {
+  it("each collection has 6–40 designs with webp, png and pdf", () => {
     for (const c of themeCollections) {
       expect(c.designs.length, c.id).toBeGreaterThanOrEqual(6);
-      expect(c.designs.length, c.id).toBeLessThanOrEqual(8);
+      expect(c.designs.length, c.id).toBeLessThanOrEqual(40); // v3.D: subject hubs grow to 25–40
       for (const d of c.designs)
         for (const ext of ["webp", "png", "pdf"])
           expect(existsSync(join(root, "public/printables", `${d.stem}.${ext}`)), `${d.stem}.${ext}`).toBe(true);
