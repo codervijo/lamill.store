@@ -44,4 +44,4 @@ to surface "last AI prompt" per project. Keep entries append-only.
 - **Asked:** Read GSC screenshots for lamill.store, explain why most pages and PDFs weren't indexed, say whether PDFs lose image search or backlinks, then commit and push the imagemill CSV.
 - **Changed:** nothing
 - **Decided:** PDFs don't cost Google Images traffic, but they leak a little backlink credit. A canonical header can wait for the 2026-12-18 review. The "thin pages" diagnosis was wrong: the latest GSC shows 224 indexed and 5 not indexed. Leave the site alone for now.
-- **Open:** Reviews on 2026-12-06/07 and 2026-12-18/19, a real-printer check (v1.H), and v4 (photo → coloring page) on hold. The imagemill CSV commit isn't done because the repo isn't in this container, so the operator must run it from a normal terminal.
+- **Open:** Reviews on 2026-12-06/07 and 2026-12-18/19, a real-printer check (v1.H), and v5 (photo → coloring page) on hold. The imagemill CSV commit isn't done because the repo isn't in this container, so the operator must run it from a normal terminal.

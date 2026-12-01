@@ -415,3 +415,45 @@ term is not a target.
 
 **Result:** *(fill on review day)*
 **Learning:** *(fill on review day)*
+
+## 2026-11-30 — Competitor analysis: dedicated coloring sites
+
+**Status:** reference (evidence for PRD v3.D, v4) · **Review:** redo at the v4.A planning lock
+
+**Data:** DataForSEO Labs competitors of mondaymandala.com (top 1,000 by shared keywords, US,
+modelled organic traffic), bulk referring domains for 39 sites, homepage + sitemap probes for 38
+sites, word/picture counts on 12 ranking pages; total ≈ $0.17. "Dedicated" = ≥ 50 % of a site's
+ranked keywords shared with mondaymandala. Traffic = DataForSEO modelled US visits/month, not measured.
+
+**Size:** 249 dedicated sites in the top 1,000; still ~30 per 200 at rank 1,000, so an estimated
+400–600 with measurable US Google traffic (extrapolation). By traffic: ≥ 1M: 1 (mondaymandala
+3.19M); 100K–1M: 11; 10K–100K: 49; 1K–10K: 110; < 1K: 78. Brands outside the count: Crayola
+4.67M, abcmouse 2.39M, homemade-gifts 1.32M.
+
+| Site | US visits/mo | Ref. domains | Sitemap URLs | Ads |
+|---|---|---|---|---|
+| mondaymandala.com | 3,189,305 | 18,208 | 1,271 | Mediavine |
+| supercoloring.com | 302,003 | 73,177 | — | AdSense |
+| coloringbunny.com | 217,403 | 340 | — | Mediavine |
+| sketchjoy.com | 211,654 | 276 | 212 | Mediavine |
+| littlecolorables.com | 194,636 | 60 | 268 | Journey |
+| coloring.ws | 91,856 | 8,028 | — | — |
+| creativekidscolor.com | 77,334 | 412 | 188 | Ezoic |
+| colorconfetti.com | 30,953 | 417 | 2,718 | Ezoic |
+| craftprofessional.com | 29,688 | 1,847 | 525 | Mediavine |
+| bipbapbop.com | 26,718 | 196 | 167 | — |
+| coloringzebra.com | 26,393 | 85 | 3,553 | Mediavine |
+| 100coloringpages.com | 16,056 | 143 | 49 | Journey |
+| coloringoo.com | 3,403 | 10,851 | 6,834 | Ezoic |
+| coloringplayzone.com | 3,672 | 114 | — | Ezoic |
+| lamill.store | ~0 | 2 | 145 | — |
+
+Ranking pages for our subjects: mondaymandala penguin 1,349 words / 42 pictures; craftprofessional
+snowman 1,781 / 57 (13 level sections); iheartcraftythings hot chocolate 2,005 / 34; bipbapbop
+penguin 394 / 79; yaycoloringpages Easter 1,164 / 38. Ours at the time: penguin hub 337 / 7,
+Jesus hub 536 / 12.
+
+**Learning:** the middle tier wins on pictures per subject page and on number of subjects, not
+on links (little correlation below 100K visits) or on a commercial operation (display ads pay for
+volume but don't explain rank). Do-more / do-less list: `AI_AGENTS.md` § Content strategy.
+Monetization deferred until impressions and clicks are up (operator 2026-11-30).

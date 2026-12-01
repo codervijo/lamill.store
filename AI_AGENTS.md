@@ -145,10 +145,21 @@ Link each storefront from the homepage. Kids’ Activities is the first live sto
 
 **Working read:** the likely path is many design pages each winning a small search, not hubs winning head terms. Keep the hubs for linking and print-all; they are a slow bet on a new site.
 
-**Candidate next moves** (not in the PRD; place them there before building; decide at the 2026-12-18/19 review):
+**Competitor learnings (2026-11-30; data in `docs/growth.md`).** There are an estimated 400–600 dedicated coloring sites with measurable US Google traffic. We compete with the middle tier (10K–100K US visits a month, about 49 sites). They win with pictures per subject page, not with links or text:
 
-- Make design pages thicker rather than adding hub copy: 120–200 unique words per page (what's in the picture, age/difficulty, color ideas; for Bible pages, a kid-level retelling and talk-about questions), and shorter related lists (4–6 links, not 17).
-- Choose new designs for winnable searches such as specific verses, specific stories and particular combinations (e.g. a ballerina bunny).
+Do more of:
+- **Pictures per subject page.** Ranking pages carry 28–80 pictures; ours carried 7. Grow every hub to 25–40 designs (PRD v3.D, v4). Images cost about $0.011 each.
+- **Level sections that match searches.** Easy, cute and detailed sections line up with the related searches Google shows ("easy penguin coloring pages").
+- **One hub per searchable subject.** A penguin hub, not just penguins inside a winter hub. Breadth comes from many subjects × deep pages.
+- **Useful hub text, 900–1,500 words.** Ranking pages run 400–2,000 words; tips by age, how to color the subject, uses at home and school.
+- **Weak top 10s.** Aim where page 1 is single pages, Pinterest pins, stock sites or paywalls (mitten, hot cocoa, Palm Sunday, Jesus).
+
+Do less of:
+- **One-picture design pages as the ranking unit.** About 80 words and one unique sentence each; middle-tier sites put the pictures on the subject page. v4.A decides keep, enrich or noindex.
+- **Link building as the lever.** Middle-tier sites rank with 60–500 linking domains (littlecolorables: 195K visits, 60 linking domains). Some links still matter (we have 2), but they are not the gap.
+- **Head terms owned by brands.** Crayola and abcmouse hold "easter coloring pages" and similar terms; take the angle they don't serve.
+- **Mixed theme hubs as a ranking play.** Keep the winter hub for browsing; the subject hubs do the ranking.
+- **Monetization.** Almost every competitor runs display ads, but none for us until impressions and clicks are up (operator 2026-11-30).
 
 ### Post-deploy checklist (do these once after the first successful deploy)
 
