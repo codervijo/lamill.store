@@ -351,3 +351,25 @@ on that day.
 
 **Effect on KPI:** the "boy ballerina" related search named in v2.D is no longer
 targeted. Judge the hub on "ballerina coloring pages" and its other long tail.
+
+## 2026-11-30 — v3.A validation: winter subjects + Easter
+
+**Status:** active (evidence for v3.B/v3.C) · **Review:** 28 d after each hub deploys
+
+**Data:** Google Ads US monthly volume via DataForSEO (avg; peak month in brackets);
+live US top 10 via treg (crawl4ai, 2026-11-30); total ≈ $0.23. Ads competition is
+advertiser competition, not ranking difficulty; the verdict rests on the top 10.
+
+| Hub (proposed URL) | US / mo | Live US top 10 | Gap we can beat | Verdict |
+|---|---|---|---|---|
+| `/kids/mitten-coloring-pages/` | 880 (Dec–Jan 4,400) | Crayola single sheet #1, twistynoodle single page, Pinterest ×2, supercoloring search, mondaymandala 26, TPT, wunderkiddy single | mostly single pages and search results; no age-sorted kids' set | **strong** |
+| `/kids/hot-cocoa-coloring-pages/` | 1,600 (Dec 8,100) | mondaymandala 28 ("hot chocolate"), Pinterest, TPT, Etsy, iheartcraftythings 30, Dreamstime, Facebook, coloringall | thin: stock, Etsy and Facebook on page 1 | **strong** |
+| `/kids/polar-bear-coloring-pages/` | 1,900 (Jan 6,600) | abcmouse, Pinterest, mondaymandala 42, fws.gov single page #4, artycraftykids, iStock, Crayola single | a single government page ranks #4; only 7 organic results | **keep** |
+| `/kids/penguin-coloring-pages/` | 9,900 (Jan 27,100) | abcmouse 30+, homemade-gifts 35, mondaymandala 41, Pinterest, Crayola, reallycolor, bipbapbop 30, iStock | crowded with 30–41-page collections; related asks: easy, cute, realistic | keep, long-tail (easy/cute) |
+| `/kids/snowman-coloring-pages/` | 2,900 (Dec 14,800) | abcmouse 50+, mondaymandala 47, Pinterest, Crayola, homemade-gifts, easypeasyandfun, Etsy, Shutterstock, craftprofessional 50+, YouTube | crowded; the December peak lands before a new hub is indexed | **defer to next winter** |
+| Easter (religious angle) | 33,100 (Mar 201,000) | Crayola, abcmouse 50+, Pinterest, yaycoloringpages, mondaymandala 500, thecolor, Adobe Stock, homemade-gifts 64 | head term out of reach; related searches show "religious Easter coloring pages" and "Easter coloring pages Jesus", which the top 10 doesn't serve | keep, religious angle only |
+| Palm Sunday | 1,300 (Mar 12,100) | Pinterest board, coloring.ws, sermons4kids, Facebook, orientaltrading blog, ministry-to-children single, Etsy, thecatholickid (paywall), TPT | single pages and paywalls; we already have "Jesus rides into Jerusalem" | **strong** |
+| `jesus coloring pages` | 6,600 (Apr 9,900) | 6 of 8 results are Pinterest pins (3 non-US), esle.io | page 1 has almost no real site; mondaymandala 51 sits in the AI overview | **strong** |
+
+**Result:** *(fill on review day)*
+**Learning:** *(fill on review day)*
