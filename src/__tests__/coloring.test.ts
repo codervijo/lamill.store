@@ -2,7 +2,7 @@
 import { describe, it, expect } from "vitest";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { themeCollections } from "../config/coloring";
+import { themeCollections, ownDesigns, byId } from "../config/coloring";
 
 const root = process.cwd();
 const sets = JSON.parse(readFileSync(join(root, "src/data/print-sets.json"), "utf8"));
@@ -14,8 +14,17 @@ describe("theme coloring collections", () => {
     expect(hubs).not.toContain("bible-coloring-pages");
   });
 
+  it("borrowed designs (home) point at a real page in their home hub", () => {
+    for (const c of themeCollections)
+      for (const d of c.designs.filter((x) => x.home)) {
+        const home = byId(d.home!);
+        expect(home, `${c.id}/${d.slug}`).toBeDefined();
+        expect(ownDesigns(home!).some((x) => x.slug === d.slug && x.stem === d.stem), `${c.id}/${d.slug}`).toBe(true);
+      }
+  });
+
   it("stems are globally unique and slugs unique per hub", () => {
-    const stems = themeCollections.flatMap((c) => c.designs.map((d) => d.stem));
+    const stems = themeCollections.flatMap((c) => ownDesigns(c).map((d) => d.stem));
     expect(new Set(stems).size).toBe(stems.length);
     for (const c of themeCollections) {
       const slugs = c.designs.map((d) => d.slug);

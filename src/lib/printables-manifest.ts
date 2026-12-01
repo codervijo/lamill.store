@@ -6,7 +6,7 @@
 // src/__tests__/printables-manifest.test.ts fails if the JSON is stale.
 // Explicit .ts extensions: Node's type stripping needs them.
 import { collections, coloringPagePath } from "../config/site.ts";
-import { themeCollections, designPath, hubPath } from "../config/coloring.ts";
+import { themeCollections, ownDesigns, designPath, hubPath } from "../config/coloring.ts";
 
 export const SITE = "https://lamill.store";
 // Clicks from inside a PDF show up in GA4 as source "pdf"; canonical URLs unchanged.
@@ -27,7 +27,7 @@ export function buildManifest(): Record<string, PdfEntry> {
     if (c.set && c.hub) out[c.set] = { title: `${c.title} Coloring Pages (Full Set)`, url: withUtm(c.hub) };
   }
   for (const c of themeCollections) {
-    for (const d of c.designs) out[d.stem] = { title: `${d.title} Coloring Page`, url: withUtm(designPath(c, d)) };
+    for (const d of ownDesigns(c)) out[d.stem] = { title: `${d.title} Coloring Page`, url: withUtm(designPath(c, d)) };
     out[c.hub] = { title: `${c.h1} (Full Set)`, url: withUtm(hubPath(c)) };
   }
   out["christmas-story"] = {

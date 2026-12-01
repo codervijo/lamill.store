@@ -265,6 +265,120 @@
     "name": "Christmas tree and presents",
     "width": 1024
   },
+  "cocoa-cocoa-and-a-book": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Mug of hot cocoa beside an open book, a blanket and cookies",
+    "contentUrl": "https://lamill.store/printables/cocoa-cocoa-and-a-book.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Mug of hot cocoa beside an open book, a blanket and cookies",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Cocoa cocoa and a book",
+    "width": 1024
+  },
+  "cocoa-cocoa-by-the-fire": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Two children in pajamas drinking hot cocoa by the fireplace with a sleeping cat",
+    "contentUrl": "https://lamill.store/printables/cocoa-cocoa-by-the-fire.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Two children in pajamas drinking hot cocoa by the fireplace with a sleeping cat",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Cocoa cocoa by the fire",
+    "width": 1024
+  },
+  "cocoa-cocoa-mug": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Big mug of hot cocoa with whipped cream and marshmallows",
+    "contentUrl": "https://lamill.store/printables/cocoa-cocoa-mug.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Big mug of hot cocoa with whipped cream and marshmallows",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Cocoa cocoa mug",
+    "width": 1024
+  },
+  "cocoa-happy-cocoa-mug": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Cute smiling mug of hot cocoa with marshmallows",
+    "contentUrl": "https://lamill.store/printables/cocoa-happy-cocoa-mug.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Cute smiling mug of hot cocoa with marshmallows",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Cocoa happy cocoa mug",
+    "width": 1024
+  },
+  "cocoa-hot-cocoa-bar": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Hot cocoa bar with a pot, mugs, jars of marshmallows and sprinkles",
+    "contentUrl": "https://lamill.store/printables/cocoa-hot-cocoa-bar.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Hot cocoa bar with a pot, mugs, jars of marshmallows and sprinkles",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Cocoa hot cocoa bar",
+    "width": 1024
+  },
+  "cocoa-penguin-with-cocoa": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Cute penguin in a knitted hat holding a mug of hot cocoa",
+    "contentUrl": "https://lamill.store/printables/cocoa-penguin-with-cocoa.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Cute penguin in a knitted hat holding a mug of hot cocoa",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Cocoa penguin with cocoa",
+    "width": 1024
+  },
   "creation": {
     "@context": "https://schema.org",
     "@type": "ImageObject",
@@ -892,6 +1006,120 @@
     "name": "King david with harp",
     "width": 1024
   },
+  "mitten-big-mitten": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "A single big mitten with a snowflake, plenty of room to decorate",
+    "contentUrl": "https://lamill.store/printables/mitten-big-mitten.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: A single big mitten with a snowflake, plenty of room to decorate",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Mitten big mitten",
+    "width": 1024
+  },
+  "mitten-building-a-snowman": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Two children in mittens building a snowman in a snowy yard with a dog",
+    "contentUrl": "https://lamill.store/printables/mitten-building-a-snowman.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Two children in mittens building a snowman in a snowy yard with a dog",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Mitten building a snowman",
+    "width": 1024
+  },
+  "mitten-kitten-in-a-mitten": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Sleepy kitten curled up inside a big knitted mitten",
+    "contentUrl": "https://lamill.store/printables/mitten-kitten-in-a-mitten.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Sleepy kitten curled up inside a big knitted mitten",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Mitten kitten in a mitten",
+    "width": 1024
+  },
+  "mitten-mittens-on-a-string": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Pair of mittens joined by a string, each with a heart",
+    "contentUrl": "https://lamill.store/printables/mitten-mittens-on-a-string.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Pair of mittens joined by a string, each with a heart",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Mitten mittens on a string",
+    "width": 1024
+  },
+  "mitten-mittens-on-the-line": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Five mittens hanging on a clothesline in the snow",
+    "contentUrl": "https://lamill.store/printables/mitten-mittens-on-the-line.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Five mittens hanging on a clothesline in the snow",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Mitten mittens on the line",
+    "width": 1024
+  },
+  "mitten-patterned-mittens": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Pair of large mittens filled with stripes, zigzags, hearts, stars and snowflakes",
+    "contentUrl": "https://lamill.store/printables/mitten-patterned-mittens.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Pair of large mittens filled with stripes, zigzags, hearts, stars and snowflakes",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Mitten patterned mittens",
+    "width": 1024
+  },
   "monster-truck-big-wheels-truck": {
     "@context": "https://schema.org",
     "@type": "ImageObject",
@@ -1194,6 +1422,234 @@
     "height": 1536,
     "license": "https://lamill.io/image-license",
     "name": "Paul and silas in prison",
+    "width": 1024
+  },
+  "penguin-baby-penguin": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Round fluffy baby penguin chick with big eyes",
+    "contentUrl": "https://lamill.store/printables/penguin-baby-penguin.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Round fluffy baby penguin chick with big eyes",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Penguin baby penguin",
+    "width": 1024
+  },
+  "penguin-cute-penguin": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Cute chubby penguin in a pom-pom hat, waving",
+    "contentUrl": "https://lamill.store/printables/penguin-cute-penguin.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Cute chubby penguin in a pom-pom hat, waving",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Penguin cute penguin",
+    "width": 1024
+  },
+  "penguin-penguin-and-chick": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Penguin parent with a fluffy chick standing on its feet",
+    "contentUrl": "https://lamill.store/printables/penguin-penguin-and-chick.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Penguin parent with a fluffy chick standing on its feet",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Penguin penguin and chick",
+    "width": 1024
+  },
+  "penguin-penguin-colony": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Penguin colony on an icy shore with chicks, divers and icebergs",
+    "contentUrl": "https://lamill.store/printables/penguin-penguin-colony.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Penguin colony on an icy shore with chicks, divers and icebergs",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Penguin penguin colony",
+    "width": 1024
+  },
+  "penguin-penguins-underwater": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Three penguins swimming underwater after fish among bubbles and seaweed",
+    "contentUrl": "https://lamill.store/printables/penguin-penguins-underwater.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Three penguins swimming underwater after fish among bubbles and seaweed",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Penguin penguins underwater",
+    "width": 1024
+  },
+  "penguin-sliding-penguin": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Happy penguin sliding on its belly down a snowy slope",
+    "contentUrl": "https://lamill.store/printables/penguin-sliding-penguin.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Happy penguin sliding on its belly down a snowy slope",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Penguin sliding penguin",
+    "width": 1024
+  },
+  "polar-bear-arctic-polar-bears": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Two polar bears on an icy shore under the northern lights with a seal and an arctic fox",
+    "contentUrl": "https://lamill.store/printables/polar-bear-arctic-polar-bears.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Two polar bears on an icy shore under the northern lights with a seal and an arctic fox",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Polar bear arctic polar bears",
+    "width": 1024
+  },
+  "polar-bear-polar-bear-cub": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Fluffy polar bear cub sitting on the snow",
+    "contentUrl": "https://lamill.store/printables/polar-bear-polar-bear-cub.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Fluffy polar bear cub sitting on the snow",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Polar bear polar bear cub",
+    "width": 1024
+  },
+  "polar-bear-polar-bear-fishing": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Polar bear on the ice peering into a fishing hole",
+    "contentUrl": "https://lamill.store/printables/polar-bear-polar-bear-fishing.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Polar bear on the ice peering into a fishing hole",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Polar bear polar bear fishing",
+    "width": 1024
+  },
+  "polar-bear-polar-bear-swimming": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Polar bear swimming among ice floes",
+    "contentUrl": "https://lamill.store/printables/polar-bear-polar-bear-swimming.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Polar bear swimming among ice floes",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Polar bear polar bear swimming",
+    "width": 1024
+  },
+  "polar-bear-polar-bears-playing": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Mother polar bear watching two cubs slide down a snowy hill",
+    "contentUrl": "https://lamill.store/printables/polar-bear-polar-bears-playing.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Mother polar bear watching two cubs slide down a snowy hill",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Polar bear polar bears playing",
+    "width": 1024
+  },
+  "polar-bear-standing-polar-bear": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Friendly polar bear standing on all fours",
+    "contentUrl": "https://lamill.store/printables/polar-bear-standing-polar-bear.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Friendly polar bear standing on all fours",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Polar bear standing polar bear",
     "width": 1024
   },
   "preschool-baby-moses": {

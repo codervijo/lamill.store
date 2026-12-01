@@ -1,12 +1,12 @@
 ---
 // v2.B — one theme coloring page (dogs, dragons, winter, …).
 import ColoringDetail from "../../../components/kids/ColoringDetail.astro";
-import { themeCollections, designAlt, designPath, designFiles, hubPath, LEVELS, DESIGN_W, DESIGN_H, type ThemeCollection, type Design } from "../../../config/coloring";
+import { themeCollections, ownDesigns, designAlt, designPath, designFiles, hubPath, LEVELS, DESIGN_W, DESIGN_H, type ThemeCollection, type Design } from "../../../config/coloring";
 import imageLd from "../../../data/images.jsonld.json";
 import { withDescription } from "../../../lib/image-ld";
 
 export function getStaticPaths() {
-  return themeCollections.flatMap((c) => c.designs.map((d) => ({ params: { hub: c.hub, slug: d.slug }, props: { c, d } })));
+  return themeCollections.flatMap((c) => ownDesigns(c).map((d) => ({ params: { hub: c.hub, slug: d.slug }, props: { c, d } })));
 }
 
 const { c, d } = Astro.props as { c: ThemeCollection; d: Design };

@@ -373,3 +373,22 @@ advertiser competition, not ranking difficulty; the verdict rests on the top 10.
 
 **Result:** *(fill on review day)*
 **Learning:** *(fill on review day)*
+
+## 2026-11-30 — v3.B: mitten, hot cocoa, polar bear, penguin hubs
+
+**Status:** active · **Review:** 2026-12-28 (28 d after deploy), again 2026-01-31 after the January peak
+
+**Change:** four one-subject hubs, 7 pages each: 6 new imagemill designs (2 easy, 2
+medium, 2 detailed; ≈ $0.27) plus the existing winter design shown as a card linking to
+its current URL (`home: "winter"`, no second page, no redirect). Print-all PDF per hub.
+The winter hub now links to all four; the homepage feature rotated to Christmas.
+
+**Hypothesis:** one-subject hubs with a clear easy → detailed spread rank for their
+subject query where the mixed winter hub can't. Targets: mitten (Dec–Jan 4,400), hot
+cocoa (Dec 8,100), polar bear (Jan 6,600), penguin (Jan 27,100; long tail: easy, cute).
+
+**Measure:** GSC web + image impressions and position per hub URL; prints/PDFs per hub
+from the v1.F counter.
+
+**Result:** *(fill on review day)*
+**Learning:** *(fill on review day)*

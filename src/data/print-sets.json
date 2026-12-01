@@ -136,5 +136,41 @@
     "unicorn-pegasus",
     "unicorn-unicorn-forest",
     "unicorn-unicorn-family"
+  ],
+  "mitten-coloring-pages": [
+    "mitten-big-mitten",
+    "mitten-mittens-on-a-string",
+    "winter-mittens-and-hat",
+    "mitten-kitten-in-a-mitten",
+    "mitten-mittens-on-the-line",
+    "mitten-patterned-mittens",
+    "mitten-building-a-snowman"
+  ],
+  "hot-cocoa-coloring-pages": [
+    "cocoa-cocoa-mug",
+    "cocoa-happy-cocoa-mug",
+    "winter-hot-cocoa",
+    "cocoa-cocoa-and-a-book",
+    "cocoa-penguin-with-cocoa",
+    "cocoa-hot-cocoa-bar",
+    "cocoa-cocoa-by-the-fire"
+  ],
+  "polar-bear-coloring-pages": [
+    "polar-bear-polar-bear-cub",
+    "polar-bear-standing-polar-bear",
+    "winter-polar-bear-and-cub",
+    "polar-bear-polar-bear-swimming",
+    "polar-bear-polar-bear-fishing",
+    "polar-bear-arctic-polar-bears",
+    "polar-bear-polar-bears-playing"
+  ],
+  "penguin-coloring-pages": [
+    "penguin-baby-penguin",
+    "penguin-cute-penguin",
+    "winter-penguin-on-ice",
+    "penguin-sliding-penguin",
+    "penguin-penguin-and-chick",
+    "penguin-penguin-colony",
+    "penguin-penguins-underwater"
   ]
 }

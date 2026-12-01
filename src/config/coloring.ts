@@ -21,6 +21,7 @@ export type Design = {
   title: string; // short name, e.g. "Sleepy Puppy"
   level: Level;
   alt: string; // what the picture shows
+  home?: string; // v3.B: id of the collection whose page hosts this design (shown here as a card, no second page)
 };
 
 export type ThemeCollection = {
@@ -146,7 +147,7 @@ export const themeCollections: ThemeCollection[] = [
       { q: "Are these the same as your Christmas pages?", a: "No. These are general winter scenes with nothing Christmas-specific. Christmas pictures such as Santa’s sleigh and a gingerbread house are on our Christmas coloring pages." },
       { q: "What should my child use to color snow?", a: "Leave it white, or shade it lightly with light blue or gray so it stands out from the paper." },
     ],
-    related: ["christmas", "thanksgiving"],
+    related: ["penguin", "polar-bear", "mitten", "cocoa", "christmas"],
     designs: [
       { slug: "mittens-and-hat", stem: "winter-mittens-and-hat", title: "Mittens and a Pom-Pom Hat", level: "easy", alt: "Pair of mittens and a knitted pom-pom hat with snowflakes" },
       { slug: "penguin-on-ice", stem: "winter-penguin-on-ice", title: "Penguin on the Ice", level: "easy", alt: "Happy penguin in a striped scarf standing on a block of ice" },
@@ -155,6 +156,158 @@ export const themeCollections: ThemeCollection[] = [
       { slug: "hot-cocoa", stem: "winter-hot-cocoa", title: "Hot Cocoa by the Window", level: "medium", alt: "Mug of hot cocoa with marshmallows and cookies by a frosty window" },
       { slug: "ice-skating-pond", stem: "winter-ice-skating-pond", title: "Ice Skating on the Pond", level: "detailed", alt: "Children ice skating on a frozen pond with snowy trees and a bench" },
       { slug: "cabin-in-the-snow", stem: "winter-cabin-in-the-snow", title: "Cabin in the Snowy Woods", level: "detailed", alt: "Log cabin with a smoking chimney in snowy woods with a deer and a rabbit" },
+    ],
+  },
+  {
+    id: "mitten",
+    hub: "mitten-coloring-pages",
+    keyword: "mitten coloring pages",
+    h1: "Mitten Coloring Pages",
+    metaTitle: "Mitten Coloring Pages for Kids — Free Printable PDFs",
+    description: "Free mitten coloring pages for kids: a big mitten to decorate, mittens on a string, a kitten in a mitten, patterned mittens and a snowman scene.",
+    nav: "Mittens",
+    intro:
+      "Seven free mitten coloring pages, from one big mitten that toddlers can fill with their own patterns to a snowy yard where two kids in mittens build a snowman. Every page prints on one US Letter sheet, and the whole set is one PDF. No sign-up, no email.",
+    sections: [
+      {
+        heading: "A mitten to design yourself",
+        body:
+          "The big mitten has only a snowflake in the middle and plenty of empty space, so it works as a mitten template: children add stripes, dots, hearts or their own name, then color it in. Print two and they have a matching pair. The patterned mittens page goes the other way, with bands of zigzags, stars and snowflakes already drawn for older kids who like small spaces.",
+      },
+      {
+        heading: "From toddler to older kids",
+        body:
+          "The big mitten, the mittens on a string and the mittens with a pom-pom hat are single, chunky shapes for ages 3 to 5. The kitten asleep in a knitted mitten and the five mittens on a clothesline add a simple background. The patterned mittens and the snowman-building scene, with a sled, a dog and a house behind, are full pages for ages 8 and up.",
+      },
+    ],
+    faq: [
+      { q: "Are these mitten coloring pages free?", a: "Yes. Every page and the full-set PDF download directly, with no account and no email address." },
+      { q: "Can I use the big mitten as a template?", a: "Yes. It prints as a large outline with lots of empty space, so children can draw their own pattern inside before coloring, or you can cut it out for a winter craft." },
+      { q: "Which page is easiest for a preschooler?", a: "The big mitten or the mittens on a string: each is one or two large shapes with thick lines and almost no background." },
+    ],
+    related: ["winter", "cocoa", "penguin"],
+    designs: [
+      { slug: "big-mitten", stem: "mitten-big-mitten", title: "Big Mitten", level: "easy", alt: "A single big mitten with a snowflake, plenty of room to decorate" },
+      { slug: "mittens-on-a-string", stem: "mitten-mittens-on-a-string", title: "Mittens on a String", level: "easy", alt: "Pair of mittens joined by a string, each with a heart" },
+      { slug: "mittens-and-hat", stem: "winter-mittens-and-hat", title: "Mittens and a Pom-Pom Hat", level: "easy", alt: "Pair of mittens and a knitted pom-pom hat with snowflakes", home: "winter" },
+      { slug: "kitten-in-a-mitten", stem: "mitten-kitten-in-a-mitten", title: "Kitten in a Mitten", level: "medium", alt: "Sleepy kitten curled up inside a big knitted mitten" },
+      { slug: "mittens-on-the-line", stem: "mitten-mittens-on-the-line", title: "Mittens on the Line", level: "medium", alt: "Five mittens hanging on a clothesline in the snow" },
+      { slug: "patterned-mittens", stem: "mitten-patterned-mittens", title: "Patterned Mittens", level: "detailed", alt: "Pair of large mittens filled with stripes, zigzags, hearts, stars and snowflakes" },
+      { slug: "building-a-snowman", stem: "mitten-building-a-snowman", title: "Building a Snowman", level: "detailed", alt: "Two children in mittens building a snowman in a snowy yard with a dog" },
+    ],
+  },
+  {
+    id: "cocoa",
+    hub: "hot-cocoa-coloring-pages",
+    keyword: "hot cocoa coloring pages",
+    h1: "Hot Cocoa Coloring Pages",
+    metaTitle: "Hot Cocoa Coloring Pages for Kids — Free Printable PDFs",
+    description: "Free hot cocoa (hot chocolate) coloring pages for kids: a mug with marshmallows, a smiling cocoa mug, a penguin with cocoa, a hot cocoa bar and more.",
+    nav: "Hot Cocoa",
+    intro:
+      "Seven free hot cocoa coloring pages, also called hot chocolate coloring pages, from one big mug piled with marshmallows to a whole hot cocoa bar. They run from easy to detailed, each prints on one US Letter page, and the full set is a single PDF. No sign-up needed.",
+    sections: [
+      {
+        heading: "Easy mugs to busy scenes",
+        body:
+          "The mug with whipped cream and the smiling cocoa mug are big, simple shapes for ages 3 to 5. The mug by the frosty window, the cocoa with a picture book and cookies, and the penguin in a knitted hat holding its mug suit five- to eight-year-olds. The hot cocoa bar and the two kids in pajamas by the fireplace are detailed pages with lots of small things to color.",
+      },
+      {
+        heading: "Pair it with real cocoa",
+        body:
+          "These pages fit a snow day or a cozy evening: print a few, make a pot of cocoa, and color while it cools. The hot cocoa bar page also works for a winter party, where each child colors their own mug design before choosing toppings.",
+      },
+    ],
+    faq: [
+      { q: "Are these hot cocoa coloring pages free?", a: "Yes. Each page and the full-set PDF download directly, with no account or email." },
+      { q: "Are these the same as hot chocolate coloring pages?", a: "Yes. Hot cocoa and hot chocolate mean the same warm drink here, so search either name and these pages fit." },
+      { q: "What color should my child use for cocoa?", a: "Brown crayons or markers for the drink, and leave the marshmallows and whipped cream white or color them light pink." },
+    ],
+    related: ["winter", "mitten", "christmas"],
+    designs: [
+      { slug: "cocoa-mug", stem: "cocoa-cocoa-mug", title: "Mug of Hot Cocoa", level: "easy", alt: "Big mug of hot cocoa with whipped cream and marshmallows" },
+      { slug: "happy-cocoa-mug", stem: "cocoa-happy-cocoa-mug", title: "Happy Cocoa Mug", level: "easy", alt: "Cute smiling mug of hot cocoa with marshmallows" },
+      { slug: "hot-cocoa", stem: "winter-hot-cocoa", title: "Hot Cocoa by the Window", level: "medium", alt: "Mug of hot cocoa with marshmallows and cookies by a frosty window", home: "winter" },
+      { slug: "cocoa-and-a-book", stem: "cocoa-cocoa-and-a-book", title: "Cocoa and a Good Book", level: "medium", alt: "Mug of hot cocoa beside an open book, a blanket and cookies" },
+      { slug: "penguin-with-cocoa", stem: "cocoa-penguin-with-cocoa", title: "Penguin with Hot Cocoa", level: "medium", alt: "Cute penguin in a knitted hat holding a mug of hot cocoa" },
+      { slug: "hot-cocoa-bar", stem: "cocoa-hot-cocoa-bar", title: "Hot Cocoa Bar", level: "detailed", alt: "Hot cocoa bar with a pot, mugs, jars of marshmallows and sprinkles" },
+      { slug: "cocoa-by-the-fire", stem: "cocoa-cocoa-by-the-fire", title: "Cocoa by the Fire", level: "detailed", alt: "Two children in pajamas drinking hot cocoa by the fireplace with a sleeping cat" },
+    ],
+  },
+  {
+    id: "polar-bear",
+    hub: "polar-bear-coloring-pages",
+    keyword: "polar bear coloring pages",
+    h1: "Polar Bear Coloring Pages",
+    metaTitle: "Polar Bear Coloring Pages for Kids — Free Printable PDFs",
+    description: "Free polar bear coloring pages for kids: a fluffy cub, a polar bear swimming, fishing through the ice, cubs sliding on snow and bears under the northern lights.",
+    nav: "Polar Bears",
+    intro:
+      "Seven free polar bear coloring pages, from a round, fluffy cub for toddlers to two bears on an icy shore under the northern lights with a seal and an arctic fox. Each page prints on one US Letter sheet, and the whole set is one PDF. No sign-up, no email.",
+    sections: [
+      {
+        heading: "Cubs for little kids, the Arctic for big kids",
+        body:
+          "The cub sitting in the snow and the standing polar bear are single large shapes for ages 3 to 5. The mother and cub, the bear swimming among ice floes and the bear peering into a fishing hole add water and ice to color. The northern-lights scene and the cubs sliding down a snowy hill are full pages for ages 8 and up.",
+      },
+      {
+        heading: "How to color a white bear",
+        body:
+          "Polar bears are white, which is hard to show on white paper. Try light gray or pale blue for the shadows along the belly and legs, and leave the rest of the fur white. A dark sky or blue water around the bear makes it stand out. Their skin is actually black and their nose is black too, so a black nose is accurate.",
+      },
+    ],
+    faq: [
+      { q: "Are these polar bear coloring pages free?", a: "Yes. Every page and the full-set PDF download directly, with no account and no email address." },
+      { q: "Which page is best for a preschooler?", a: "The polar bear cub or the standing polar bear: one big animal, thick lines and almost no background." },
+      { q: "Do polar bears and penguins live together?", a: "No. Polar bears live in the Arctic, near the North Pole, and penguins live in the Southern Hemisphere, mostly around Antarctica. Our penguin pages are on a separate page." },
+    ],
+    related: ["penguin", "winter", "mitten"],
+    designs: [
+      { slug: "polar-bear-cub", stem: "polar-bear-polar-bear-cub", title: "Polar Bear Cub", level: "easy", alt: "Fluffy polar bear cub sitting on the snow" },
+      { slug: "standing-polar-bear", stem: "polar-bear-standing-polar-bear", title: "Standing Polar Bear", level: "easy", alt: "Friendly polar bear standing on all fours" },
+      { slug: "polar-bear-and-cub", stem: "winter-polar-bear-and-cub", title: "Polar Bear and Cub", level: "medium", alt: "Polar bear mother and cub with icebergs behind them", home: "winter" },
+      { slug: "polar-bear-swimming", stem: "polar-bear-polar-bear-swimming", title: "Polar Bear Swimming", level: "medium", alt: "Polar bear swimming among ice floes" },
+      { slug: "polar-bear-fishing", stem: "polar-bear-polar-bear-fishing", title: "Polar Bear Fishing", level: "medium", alt: "Polar bear on the ice peering into a fishing hole" },
+      { slug: "arctic-polar-bears", stem: "polar-bear-arctic-polar-bears", title: "Polar Bears Under the Northern Lights", level: "detailed", alt: "Two polar bears on an icy shore under the northern lights with a seal and an arctic fox" },
+      { slug: "polar-bears-playing", stem: "polar-bear-polar-bears-playing", title: "Polar Bear Cubs Playing", level: "detailed", alt: "Mother polar bear watching two cubs slide down a snowy hill" },
+    ],
+  },
+  {
+    id: "penguin",
+    hub: "penguin-coloring-pages",
+    keyword: "penguin coloring pages",
+    h1: "Penguin Coloring Pages",
+    metaTitle: "Penguin Coloring Pages for Kids — Free, Easy and Cute PDFs",
+    description: "Free penguin coloring pages for kids: an easy baby penguin, a cute penguin in a hat, a penguin sliding on its belly, a parent and chick, and penguins underwater.",
+    nav: "Penguins",
+    intro:
+      "Seven free penguin coloring pages, starting with easy, cute penguins for toddlers: a round baby penguin, a penguin waving in a pom-pom hat and a penguin in a scarf on a block of ice. Older kids get a whole penguin colony and penguins chasing fish underwater. Each prints on one US Letter page; the full set is one PDF.",
+    sections: [
+      {
+        heading: "Easy and cute penguins first",
+        body:
+          "Three of the seven pages are easy: one big penguin, thick outlines and nearly empty backgrounds, so a three-year-old can stay inside the lines. The penguin sliding on its belly and the parent with a chick on its feet add snow and ice. The colony on the shore, with divers, chicks and a whale tail out at sea, and the underwater page with fish and seaweed are detailed pages for ages 8 and up.",
+      },
+      {
+        heading: "Coloring a penguin",
+        body:
+          "Most penguins have a black back and head and a white front, so a black crayon or marker for the back and a light touch of gray or nothing for the belly works well. Some species have yellow or orange patches near the neck, which gives kids a reason to reach for a bright color. The hat, scarf and fish are free for any color they like.",
+      },
+    ],
+    faq: [
+      { q: "Are these penguin coloring pages free?", a: "Yes. Every page and the full-set PDF download directly, with no account or email." },
+      { q: "Which penguin page is easiest?", a: "The baby penguin: one round shape with big eyes, tiny flippers and no background." },
+      { q: "Where do penguins live?", a: "Almost all penguins live in the Southern Hemisphere, many around Antarctica. They don't share a home with polar bears, which live in the Arctic; those are on our polar bear coloring pages." },
+    ],
+    related: ["polar-bear", "winter", "cocoa"],
+    designs: [
+      { slug: "baby-penguin", stem: "penguin-baby-penguin", title: "Baby Penguin", level: "easy", alt: "Round fluffy baby penguin chick with big eyes" },
+      { slug: "cute-penguin", stem: "penguin-cute-penguin", title: "Cute Penguin in a Hat", level: "easy", alt: "Cute chubby penguin in a pom-pom hat, waving" },
+      { slug: "penguin-on-ice", stem: "winter-penguin-on-ice", title: "Penguin on the Ice", level: "easy", alt: "Happy penguin in a striped scarf standing on a block of ice", home: "winter" },
+      { slug: "sliding-penguin", stem: "penguin-sliding-penguin", title: "Sliding Penguin", level: "medium", alt: "Happy penguin sliding on its belly down a snowy slope" },
+      { slug: "penguin-and-chick", stem: "penguin-penguin-and-chick", title: "Penguin and Chick", level: "medium", alt: "Penguin parent with a fluffy chick standing on its feet" },
+      { slug: "penguin-colony", stem: "penguin-penguin-colony", title: "Penguin Colony", level: "detailed", alt: "Penguin colony on an icy shore with chicks, divers and icebergs" },
+      { slug: "penguins-underwater", stem: "penguin-penguins-underwater", title: "Penguins Underwater", level: "detailed", alt: "Three penguins swimming underwater after fish among bubbles and seaweed" },
     ],
   },
   {
@@ -462,7 +615,9 @@ export const themeCollections: ThemeCollection[] = [
 ];
 
 export const hubPath = (c: ThemeCollection) => `/kids/${c.hub}/`;
-export const designPath = (c: ThemeCollection, d: Design) => `/kids/${c.hub}/${d.slug}/`;
+export const designPath = (c: ThemeCollection, d: Design) => `/kids/${(d.home ? byId(d.home) ?? c : c).hub}/${d.slug}/`;
+/** Designs whose detail page lives in this collection (excludes cards borrowed from another hub). */
+export const ownDesigns = (c: ThemeCollection) => c.designs.filter((d) => !d.home);
 export const designFiles = (d: Design) => ({
   preview: `/printables/${d.stem}.webp`,
   png: `/printables/${d.stem}.png`,
@@ -478,7 +633,7 @@ export const designAlt = (d: Design) =>
 export const setPdf = (c: ThemeCollection) => `/printables/${c.hub}.pdf`;
 /** Seasonal collection featured on the homepage — rotate: Thanksgiving until
  *  Nov 26, then Christmas, then Winter after Dec 25. */
-export const featuredThemeId = "thanksgiving";
+export const featuredThemeId = "christmas";
 export const byId = (id: string) => themeCollections.find((c) => c.id === id);
 // imagemill exports 1024×1536 portrait for every design.
 export const DESIGN_W = 1024;
