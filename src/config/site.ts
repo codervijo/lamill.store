@@ -1,4 +1,4 @@
-import { Baby, BookOpen, Library, Quote, Star, Users, type LucideIcon } from "lucide-react";
+import { Baby, BookOpen, Flower2, Heart, Library, Quote, Star, Users, type LucideIcon } from "lucide-react";
 
 /**
  * LaMill Store — single source of truth for storefronts, collections,
@@ -60,11 +60,23 @@ export const printableAlt = (p: Printable) => `${p.title} for kids, black-and-wh
 
 export const coloringPagePath = (p: Printable) => `/kids/bible-coloring-pages/${p.slug}/`;
 
+/** v3.C: the pages a hub shows, in order — `cards` if set (may borrow from other collections), else its own printables. */
+export function hubCards(c: Collection): Printable[] {
+  if (!c.cards) return c.printables;
+  const all = collections.flatMap((x) => x.printables);
+  return c.cards.map((slug) => {
+    const p = all.find((x) => x.slug === slug);
+    if (!p) throw new Error(`${c.id}: card ${slug} is not a printable`);
+    return p;
+  });
+}
+
 export type Collection = {
   id: string;
   title: string;
   hub?: string; // v1.E sub-hub page for this collection, e.g. /kids/bible-coloring-pages/verses/
   set?: string; // print-all PDF stem (src/data/print-sets.json key), e.g. bible-verse-coloring-pages
+  cards?: string[]; // v3.C: ordered slugs shown on the hub — own pages plus pages borrowed from other collections (no second page); default: own printables
   blurb: string;
   icon: LucideIcon;
   printables: Printable[];
@@ -364,6 +376,78 @@ export const collections: Collection[] = [
         id: "books-letters", slug: "books-of-the-bible-letters-and-revelation", title: "Letters and Revelation Coloring Page", passage: "Romans–Revelation",
         blurb: "The twenty-one letters and Revelation as tiles to color under a dove, a quill and sealed letters.",
         preview: "/printables/books-letters-revelation.webp", file: "/printables/books-letters-revelation.png", pdf: "/printables/books-letters-revelation.pdf", width: 1024, height: 1536,
+      },
+    ],
+  },
+  {
+    id: "easter",
+    set: "easter-bible-coloring-pages",
+    title: "The Easter Story",
+    hub: "/kids/bible-coloring-pages/easter/",
+    blurb: "Easter Bible coloring pages, from Palm Sunday and the Last Supper to the empty tomb and Jesus risen.",
+    icon: Flower2,
+    cards: ["jesus-rides-into-jerusalem", "jesus-washes-the-disciples-feet", "the-last-supper", "jesus-prays-in-the-garden", "jesus-on-the-cross", "the-empty-tomb", "jesus-appears-to-mary", "easter-lilies-and-the-empty-cross"],
+    printables: [
+      {
+        id: "feet", slug: "jesus-washes-the-disciples-feet", title: "Jesus Washes His Friends’ Feet Coloring Page", passage: "John 13",
+        blurb: "Jesus kneels with a towel and a basin of water to wash his friends’ feet, showing them how to serve each other.",
+        preview: "/printables/jesus-washes-the-disciples-feet.webp", file: "/printables/jesus-washes-the-disciples-feet.png", pdf: "/printables/jesus-washes-the-disciples-feet.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "supper", slug: "the-last-supper", title: "The Last Supper Coloring Page", passage: "Luke 22",
+        blurb: "Jesus breaks bread with his twelve friends around a long table in an upper room lit by oil lamps.",
+        preview: "/printables/the-last-supper.webp", file: "/printables/the-last-supper.png", pdf: "/printables/the-last-supper.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "garden", slug: "jesus-prays-in-the-garden", title: "Jesus Prays in the Garden Coloring Page", passage: "Luke 22",
+        blurb: "Jesus kneels by a rock to pray in the olive garden under the moon while his friends sleep nearby.",
+        preview: "/printables/jesus-prays-in-the-garden.webp", file: "/printables/jesus-prays-in-the-garden.png", pdf: "/printables/jesus-prays-in-the-garden.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "cross", slug: "jesus-on-the-cross", title: "Jesus on the Cross Coloring Page", passage: "Luke 23",
+        blurb: "Mary and John look toward a far-off hill with three small crosses on Good Friday, a gentle page for young children.",
+        preview: "/printables/jesus-on-the-cross.webp", file: "/printables/jesus-on-the-cross.png", pdf: "/printables/jesus-on-the-cross.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "risen", slug: "jesus-appears-to-mary", title: "He Is Risen: Jesus Appears to Mary Coloring Page", passage: "John 20",
+        blurb: "The risen Jesus greets Mary Magdalene in the garden at sunrise, the open tomb behind them.",
+        preview: "/printables/jesus-appears-to-mary.webp", file: "/printables/jesus-appears-to-mary.png", pdf: "/printables/jesus-appears-to-mary.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "lilies", slug: "easter-lilies-and-the-empty-cross", title: "Easter Lilies and the Empty Cross Coloring Page", passage: "Matthew 28:6",
+        blurb: "An empty cross on a hill at sunrise with three big Easter lilies and a butterfly, simple enough for preschoolers.",
+        preview: "/printables/easter-lilies-and-the-empty-cross.webp", file: "/printables/easter-lilies-and-the-empty-cross.png", pdf: "/printables/easter-lilies-and-the-empty-cross.pdf", width: 1024, height: 1536,
+      },
+    ],
+  },
+  {
+    id: "jesus",
+    set: "jesus-coloring-pages",
+    title: "Jesus",
+    hub: "/kids/jesus-coloring-pages/",
+    blurb: "Welcoming children, calling the fishermen, teaching on the hill, healing and calming the storm.",
+    icon: Heart,
+    cards: ["jesus-with-open-arms", "jesus-blesses-the-children", "preschool-jesus-and-the-lamb", "jesus-is-baptized", "jesus-and-the-fishermen", "sermon-on-the-mount", "jesus-calms-the-storm", "jesus-walks-on-water", "jesus-feeds-the-five-thousand", "jesus-heals-a-little-girl", "jesus-heals-the-blind-man", "the-lost-sheep"],
+    printables: [
+      {
+        id: "arms", slug: "jesus-with-open-arms", title: "Jesus with Open Arms Coloring Page", passage: "Matthew 11:28",
+        blurb: "Jesus smiles with his arms open wide in welcome, one big simple figure for the youngest children.",
+        preview: "/printables/jesus-with-open-arms.webp", file: "/printables/jesus-with-open-arms.png", pdf: "/printables/jesus-with-open-arms.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "fishermen", slug: "jesus-and-the-fishermen", title: "Jesus Calls the Fishermen Coloring Page", passage: "Luke 5",
+        blurb: "Jesus calls from the shore to two fishermen whose boat and nets are overflowing with fish.",
+        preview: "/printables/jesus-and-the-fishermen.webp", file: "/printables/jesus-and-the-fishermen.png", pdf: "/printables/jesus-and-the-fishermen.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "mount", slug: "sermon-on-the-mount", title: "Sermon on the Mount Coloring Page", passage: "Matthew 5",
+        blurb: "Jesus sits on a grassy hillside teaching families and children gathered on the grass below.",
+        preview: "/printables/sermon-on-the-mount.webp", file: "/printables/sermon-on-the-mount.png", pdf: "/printables/sermon-on-the-mount.pdf", width: 1024, height: 1536,
+      },
+      {
+        id: "jairus", slug: "jesus-heals-a-little-girl", title: "Jesus Heals a Little Girl Coloring Page", passage: "Mark 5",
+        blurb: "Jesus takes a little girl by the hand and she sits up in bed, smiling, while her mother and father look on.",
+        preview: "/printables/jesus-heals-a-little-girl.webp", file: "/printables/jesus-heals-a-little-girl.png", pdf: "/printables/jesus-heals-a-little-girl.pdf", width: 1024, height: 1536,
       },
     ],
   },

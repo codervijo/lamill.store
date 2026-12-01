@@ -392,3 +392,26 @@ from the v1.F counter.
 
 **Result:** *(fill on review day)*
 **Learning:** *(fill on review day)*
+
+## 2026-11-30 — v3.C: Easter Bible and Jesus coloring hubs
+
+**Status:** active · **Review:** 2027-02-28 (indexing before the March peak), again 2027-04-15 after Easter
+
+**Change:** `/kids/bible-coloring-pages/easter/`, 8 pages in Holy Week order (6 new + Palm
+Sunday and the empty tomb borrowed from the main Bible set), and `/kids/jesus-coloring-pages/`,
+12 pages (4 new + 8 existing Jesus story pages). Borrowed pages show as cards linking to
+their existing URLs (`cards` in site.ts); no new detail pages for them. 10 imagemill
+designs ≈ $0.13 including two redos: the cross page was first drawn close-up (redone as
+three small crosses on a far hill), and the healing page had a modern bedroom (redone
+in a first-century house).
+
+**Hypothesis:** the religious Easter angle and a real Jesus hub rank where page 1 is
+weak: Palm Sunday (Mar 12,100; single pages and paywalls) and "jesus coloring pages"
+(6,600; 6 of 8 results are Pinterest pins). The general "easter coloring pages" head
+term is not a target.
+
+**Measure:** GSC impressions and position for both hub URLs and the new detail pages
+(last supper, he is risen, jesus on the cross); prints/PDFs from the v1.F counter.
+
+**Result:** *(fill on review day)*
+**Learning:** *(fill on review day)*

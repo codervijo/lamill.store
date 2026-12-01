@@ -2,7 +2,7 @@
 import { describe, it, expect } from "vitest";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { collections } from "../config/site";
+import { collections, hubCards } from "../config/site";
 
 const root = process.cwd();
 const sets = JSON.parse(readFileSync(join(root, "src/data/print-sets.json"), "utf8"));
@@ -11,15 +11,23 @@ const all = collections.flatMap((c) => c.printables);
 const subsets = collections.filter((c) => c.hub);
 const stem = (p: string) => p.replace(/^\/printables\//, "").replace(/\.\w+$/, "");
 // static pages living in /kids/bible-coloring-pages/ — a detail slug must never shadow one
-const RESERVED = ["christmas", "verses", "preschool", "characters", "books-of-the-bible"];
+const RESERVED = ["christmas", "verses", "preschool", "characters", "books-of-the-bible", "easter"];
 
 describe("Bible sub-hubs", () => {
-  it("four sub-hubs, six pages each, each with a page file and a print-all set", () => {
-    expect(subsets.map((c) => c.id)).toEqual(["verses", "preschool", "characters", "books"]);
+  it("sub-hubs have a page file and a print-all set matching their cards", () => {
+    expect(subsets.map((c) => c.id)).toEqual(["verses", "preschool", "characters", "books", "easter", "jesus"]);
     for (const c of subsets) {
-      expect(c.printables.length, c.id).toBe(6);
+      expect(c.printables.length, c.id).toBeGreaterThanOrEqual(c.cards ? 4 : 6);
+      expect(c.printables.length, c.id).toBeLessThanOrEqual(c.cards ? 8 : 6);
       expect(existsSync(join(root, "src/pages", `${c.hub!.replace(/\/$/, "")}.astro`)), c.hub).toBe(true);
-      expect(sets[c.set!], c.id).toEqual(c.printables.map((p) => stem(p.pdf!)));
+      expect(sets[c.set!], c.id).toEqual(hubCards(c).map((p) => stem(p.pdf!)));
+    }
+  });
+
+  it("v3.C: a hub with cards shows each of its own pages exactly once", () => {
+    for (const c of subsets.filter((x) => x.cards)) {
+      expect(new Set(c.cards).size, c.id).toBe(c.cards!.length);
+      for (const p of c.printables) expect(c.cards, `${c.id}/${p.slug}`).toContain(p.slug);
     }
   });
 

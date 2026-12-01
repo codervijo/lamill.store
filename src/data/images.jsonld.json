@@ -683,6 +683,25 @@
     "name": "Dragon dragon with flowers",
     "width": 1024
   },
+  "easter-lilies-and-the-empty-cross": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Easter lilies and the empty cross",
+    "contentUrl": "https://lamill.store/printables/easter-lilies-and-the-empty-cross.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: An empty cross on a hill with a sunrise and three Easter lilies",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Easter lilies and the empty cross",
+    "width": 1024
+  },
   "flower-butterfly-and-flowers": {
     "@context": "https://schema.org",
     "@type": "ImageObject",
@@ -816,6 +835,44 @@
     "name": "Flower tulips",
     "width": 1024
   },
+  "jesus-and-the-fishermen": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Jesus calls the fishermen",
+    "contentUrl": "https://lamill.store/printables/jesus-and-the-fishermen.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Jesus on the shore calling to fishermen in a boat full of fish",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Jesus and the fishermen",
+    "width": 1024
+  },
+  "jesus-appears-to-mary": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "He is risen: Jesus appears to Mary",
+    "contentUrl": "https://lamill.store/printables/jesus-appears-to-mary.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: The risen Jesus greeting Mary Magdalene in the garden at sunrise",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Jesus appears to mary",
+    "width": 1024
+  },
   "jesus-as-a-boy-in-the-temple": {
     "@context": "https://schema.org",
     "@type": "ImageObject",
@@ -892,6 +949,25 @@
     "name": "Jesus feeds the five thousand",
     "width": 1024
   },
+  "jesus-heals-a-little-girl": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Jesus heals a little girl",
+    "contentUrl": "https://lamill.store/printables/jesus-heals-a-little-girl.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Jesus holding the hand of a little girl as she sits up in bed, her parents beside her",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Jesus heals a little girl",
+    "width": 1024
+  },
   "jesus-heals-the-blind-man": {
     "@context": "https://schema.org",
     "@type": "ImageObject",
@@ -930,6 +1006,44 @@
     "name": "Jesus is baptized",
     "width": 1024
   },
+  "jesus-on-the-cross": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Jesus on the cross",
+    "contentUrl": "https://lamill.store/printables/jesus-on-the-cross.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Three crosses on a hill seen from a distance, Mary and John at the foot of the hill",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Jesus on the cross",
+    "width": 1024
+  },
+  "jesus-prays-in-the-garden": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Jesus prays in the garden",
+    "contentUrl": "https://lamill.store/printables/jesus-prays-in-the-garden.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Jesus praying by a rock in the olive garden at night",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Jesus prays in the garden",
+    "width": 1024
+  },
   "jesus-rides-into-jerusalem": {
     "@context": "https://schema.org",
     "@type": "ImageObject",
@@ -966,6 +1080,44 @@
     "height": 1536,
     "license": "https://lamill.io/image-license",
     "name": "Jesus walks on water",
+    "width": 1024
+  },
+  "jesus-washes-the-disciples-feet": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Jesus washes his friends' feet",
+    "contentUrl": "https://lamill.store/printables/jesus-washes-the-disciples-feet.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Jesus washing a disciple's feet with a basin and towel",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Jesus washes the disciples feet",
+    "width": 1024
+  },
+  "jesus-with-open-arms": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "Jesus with open arms",
+    "contentUrl": "https://lamill.store/printables/jesus-with-open-arms.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Jesus smiling with his arms open wide",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Jesus with open arms",
     "width": 1024
   },
   "joseph-coat-of-many-colors": {
@@ -1937,6 +2089,25 @@
     "name": "Ruth and naomi",
     "width": 1024
   },
+  "sermon-on-the-mount": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "The Sermon on the Mount",
+    "contentUrl": "https://lamill.store/printables/sermon-on-the-mount.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Jesus teaching a crowd of families on a grassy hillside",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "Sermon on the mount",
+    "width": 1024
+  },
   "thanksgiving-cornucopia": {
     "@context": "https://schema.org",
     "@type": "ImageObject",
@@ -2144,6 +2315,25 @@
     "height": 1536,
     "license": "https://lamill.io/image-license",
     "name": "The journey to bethlehem",
+    "width": 1024
+  },
+  "the-last-supper": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "acquireLicensePage": "https://lamill.io/contact",
+    "caption": "The Last Supper",
+    "contentUrl": "https://lamill.store/printables/the-last-supper.webp",
+    "copyrightNotice": "© 2026 lamill.io",
+    "creator": {
+      "@type": "Organization",
+      "name": "lamill.io"
+    },
+    "creditText": "lamill.io",
+    "description": "Coloring page: Jesus breaking bread with his twelve friends at the Last Supper",
+    "encodingFormat": "image/webp",
+    "height": 1536,
+    "license": "https://lamill.io/image-license",
+    "name": "The last supper",
     "width": 1024
   },
   "the-lost-sheep": {
