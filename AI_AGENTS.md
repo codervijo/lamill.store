@@ -130,6 +130,26 @@ uses Pages Functions with D1:
 
 Link each storefront from the homepage. Kids’ Activities is the first live storefront; the Etsy shop and physical goods store appear on the homepage as “coming soon.” Start by publishing free Bible-based coloring pages, puzzles, and mazes; everyday themes come later (phase not yet placed — see `docs/prd.md` § Open questions). Add Etsy shop profiles and a physical goods catalog when those storefronts open.
 
+**Page strategy (as of 2026-11-30): thick hubs, thin design pages.**
+
+- **Hubs** (16 pages, ~314 words each: card grid, print-all PDF, guidance, FAQ, schema) target the head terms such as "unicorn coloring pages".
+- **Design pages** (129 pages, ~80 words, one unique sentence each) target Google Images and long-tail searches.
+- **PDFs** rank on their own sometimes and link back to the site (v1.G).
+
+**First-month GSC, 2026-11-01 to 11-28:**
+
+- Web: 129 impressions, 2 clicks, average position 22.6. Images: 100 impressions, 0 clicks, average position 65.8.
+- Both clicks came from long-tail searches: "john 3:16 coloring pages" (position 6) and a preschool PDF. Ballerina design pages already rank 4–8.
+- Hubs show mostly in image search, at positions 35–90. Their head terms are dominated by established sites.
+- Indexing is not the blocker: 224 pages were indexed and 5 not indexed on 2026-11-26.
+
+**Working read:** the likely path is many design pages each winning a small search, not hubs winning head terms. Keep the hubs for linking and print-all; they are a slow bet on a new site.
+
+**Candidate next moves** (not in the PRD; place them there before building; decide at the 2026-12-18/19 review):
+
+- Make design pages thicker rather than adding hub copy: 120–200 unique words per page (what's in the picture, age/difficulty, color ideas; for Bible pages, a kid-level retelling and talk-about questions), and shorter related lists (4–6 links, not 17).
+- Choose new designs for winnable searches such as specific verses, specific stories and particular combinations (e.g. a ballerina bunny).
+
 ### Post-deploy checklist (do these once after the first successful deploy)
 
 - [ ] Verify in **Google Search Console** at https://search.google.com/search-console — add as `sc-domain:lamill.store` property; verify via DNS TXT record. Until this is done, no SEO traffic data is observable for this site (and the workspace-wide `30 commercial sites with traffic` goal can't credit it).

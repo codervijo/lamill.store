@@ -27,3 +27,21 @@ to surface "last AI prompt" per project. Keep entries append-only.
 > per sub-set, books of the Bible as one page per group, quick keyword check first.
 > Built verses / preschool / characters / books-of-the-Bible hubs (24 pages, 28 PDFs);
 > verse and book text typeset in code over imagemill art.
+
+## 2026-11-26 — code session
+- **Asked:** Whether GA4 or GSC data could show the operator's kids printing from lamill.store.
+- **Changed:** Nothing.
+- **Decided:** GSC can't show it because it only counts visits from Google search. GA4 has no API access from this session. The site's own v1.F print counter is the right source, but it couldn't be queried because the container has no Cloudflare tool or access.
+- **Open:** The operator to check the counter at `/api/stats?key=<STATS_TOKEN>&days=28` or look at GA4 Realtime, then paste the stats page or a screenshot for Claude to read.
+
+## 2026-11-30 — code session
+- **Asked:** A short summary of the lamill.store print/download counter and how to access it, then live-site, Search Console and counter checks, then a look at the latest screenshot.
+- **Changed:** Nothing.
+- **Decided:** The live site checked out: pages return 200, `/api/stats` without a key returns 404, and a made-up page returns 404. The counter and Search Console couldn't be checked because the session had no `STATS_TOKEN`, no `../portfolio` folder and no `uv`. The container can't see screenshots either.
+- **Open:** The operator needs to open the stats URL with the key or rerun the session with `portfolio` and `uv` available. They also need to copy the screenshot into the project as `shot.png` for review.
+
+## 2026-11-30 — code session
+- **Asked:** Read GSC screenshots for lamill.store, explain why most pages and PDFs weren't indexed, say whether PDFs lose image search or backlinks, then commit and push the imagemill CSV.
+- **Changed:** nothing
+- **Decided:** PDFs don't cost Google Images traffic, but they leak a little backlink credit. A canonical header can wait for the 2026-12-18 review. The "thin pages" diagnosis was wrong: the latest GSC shows 224 indexed and 5 not indexed. Leave the site alone for now.
+- **Open:** Reviews on 2026-12-06/07 and 2026-12-18/19, a real-printer check (v1.H), and v4 (photo → coloring page) on hold. The imagemill CSV commit isn't done because the repo isn't in this container, so the operator must run it from a normal terminal.
