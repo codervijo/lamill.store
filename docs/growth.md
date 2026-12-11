@@ -57,17 +57,17 @@ https://search.google.com/search-console directly.
 ---
 
 ## 2026-11-07 — Free printables can attract parents through search and sharing.
-- **Status:** active
+- **Status:** reviewed 2026-12-11 · Ongoing tracking moved to the per-phase entries below.
 - **Hypothesis:** Free printables can attract parents through search and sharing. Compare standard and personalized activities, then turn the results into a case study that shows ecommerce prospects how LaMill tests customer acquisition.
 - **KPI:** any GSC traffic — clicks, impressions, indexed-page count
 - **Baseline:** 0 clicks / 0 impressions (just deployed)
 - **Action:** project scaffolded via `portfolio new bootstrap`; first deploy pending. After deploy: verify in GSC as `sc-domain:lamill.store` and submit the sitemap.
-- **Result:** TBD — review 2026-12-05
-- **Learning:** TBD
+- **Result:** GSC 2026-11-08 → 12-10 (incl. fresh data): web 354 impressions, 5 clicks, avg position 33.5; image 129 impressions, 0 clicks, avg position 65.2. Sitemap 285 URLs, read 2026-12-09, 0 errors.
+- **Learning:** Search alone brings parents in, but slowly: the first month gave impressions mostly on Bible pages and only a handful of clicks. Sharing can't be judged from GSC; it needs the v1.F counter (`utm_source=share`), which wasn't read in this review.
 
 ## 2026-11-08 — v2.B: five everyday/seasonal coloring hubs
 
-**Status:** active · **Review:** 2026-12-06 (28 d after deploy; extend if not yet indexed)
+**Status:** reviewed 2026-12-11 · **Next look:** 2027-01-08 (Christmas and winter results after the season)
 
 **Hypothesis:** dedicated kids' coloring hubs with 7 original designs sorted
 easy → detailed, a PDF per design and a print-all PDF, beat the thin or
@@ -106,13 +106,30 @@ pages with BreadcrumbList / CollectionPage / FAQPage / ImageObject JSON-LD,
 image sitemap entries, links from `/kids/` and between related hubs; Bible
 Christmas ↔ general Christmas cross-linked.
 
-**Result:** *(fill on review day)*
-**Learning:** *(fill on review day)*
+**Result:** GSC 2026-11-08 → 12-10, hub plus its design pages, web / image impressions (all 0 clicks):
+
+| Hub | Web imp (avg pos) | Image imp (avg pos) | Queries seen |
+|---|---|---|---|
+| Christmas | 3 (23) | 3 (68) | — |
+| Winter | 2 (52) | 0 | — |
+| Dogs | 8 (24) | 4 (26) | puppy coloring pages pdf |
+| Dragons | 11 (64) | 0 | dragon coloring pages for preschoolers / printable pdf |
+| Monster trucks | 1 (66) | 0 | — |
+
+Total 25 web and 7 image impressions, out of 354 and 129 site-wide. Every hub
+except monster trucks shows impressions on the hub URL itself, so all are indexed;
+the hypothesis (impressions within one window) technically passed, but the counts are tiny.
+
+**Learning:** 7-design hubs aimed at a head term earn almost nothing, even in
+season: the Christmas hub got 3 web impressions in early December for a 135K/mo
+term. The queries that did show up are long-tail ("puppy … pdf", "dragon … for
+preschoolers"). Matches the competitor analysis (2026-11-30): ranking pages carry
+28–80 pictures. These five hubs are v4.B / v4.C deepening candidates.
 
 
 ## 2026-11-08 — v2.B add-on: Thanksgiving hub (fast-ranking test)
 
-**Status:** active · **Review:** 2026-11-27 (day after Thanksgiving), then 2026-12-06 with the other v2.B hubs
+**Status:** reviewed 2026-12-11 · **Next look:** 2027-10-15 (before Thanksgiving 2027)
 
 **Hypothesis:** a new Thanksgiving hub can earn impressions before the holiday
 (2026-11-26), even though the site isn't indexed yet. Added by the operator
@@ -128,13 +145,20 @@ thebestideasforkids, hessunacademy, Monday Mandala, a Yahoo listicle) plus a
 Pinterest pin; none sorts by age, and none has a blank "thankful tree" page.
 **URL:** `/kids/thanksgiving-coloring-pages/` (7 designs, print-all PDF).
 
-**Result:** *(fill on review day)*
-**Learning:** *(fill on review day)*
+**Result:** passed. Impressions before the holiday: web 5 (first on 2026-11-13, avg pos 49),
+image 22 on the hub (Nov 24–26, avg pos 35; 23 in the window); 0 clicks. Queries: pumpkin
+pie coloring page / sheet, thankful tree coloring page printable free. After Nov 26 it
+dropped to almost nothing (2 impressions to Dec 8).
+
+**Learning:** Google did show a new hub within ~5 days on a barely-indexed site, and
+image search reacted to the holiday peak; position was too low to get clicks. For 2027
+the page has its indexing in place; it needs more designs and to be live by mid-October
+(not yet in the PRD; v8.C doesn't list Thanksgiving).
 
 
 ## 2026-11-09 — Image sitemap submitted to GSC
 
-**Status:** active · **Review:** 2026-12-07
+**Status:** reviewed 2026-12-11
 
 **Hypothesis:** submitting `image-sitemap.xml` directly in GSC (it was only
 declared in robots.txt) gets coloring-page images indexed sooner and earns
@@ -152,8 +176,15 @@ sampled URLs indexed.
 lamill.store --url https://lamill.store/image-sitemap.xml` → submitted
 (63 images), pending first fetch.
 
-**Result:** *(fill on review day)*
-**Learning:** *(fill on review day)*
+**Result:** fetched, last 2026-12-07, 0 errors, 0 warnings; 243 images listed (was 63).
+(The API's "indexed" count shows 0 for every sitemap, so it says nothing.) Image search
+2026-11-08 → 12-10: 129 impressions, 0 clicks, avg position 65.2, mostly Bible pages
+(Noah's Ark, Christmas story) and the Thanksgiving hub.
+
+**Learning:** Image impressions did start, but with no control group we can't say
+the GSC submission caused them rather than normal crawling. Image positions (~65) are
+far worse than web (~33), so image search isn't a shortcut yet. Keep the sitemap
+submitted; nothing more to do.
 
 
 ## 2026-11-10 — Index snapshot: 76/78 indexed, 0 impressions
@@ -474,6 +505,65 @@ on the subject term and its easy/cute/realistic variants.
 
 **Measure:** per hub, GSC web + image impressions and average position before/after; long-tail
 queries containing easy / cute / realistic / template.
+
+**Result:** *(fill on review day)*
+**Learning:** *(fill on review day)*
+
+## 2026-12-11 — v4 validation: winnable seasonal and narrow terms
+
+**Status:** active (evidence for v4.E–v4.G) · **Review:** 28 d after each hub deploys
+
+**Data:** Google Ads US monthly volume via DataForSEO for 144 "<subject> coloring pages"
+terms (avg; peak month in brackets); DataForSEO Labs keyword difficulty; live US top 10
+via treg (crawl4ai, 2026-12-11); related keywords for 6 existing hubs; total ≈ $0.23.
+KD came back 0–5 for nearly every term (train 68, Easter 17, Christmas 12 are the
+exceptions), so it does not separate winnable from unwinnable here; the verdict rests on
+who holds page 1. "Weak" = mostly Pinterest pins, Etsy, stock sites or bare PDF files.
+
+| Term | US / mo (peak) | Live US top 10 | Verdict |
+|---|---|---|---|
+| st patricks day coloring pages | 14,800 (Mar 135,000) | 7 of 9 Pinterest pins, karenswhimsy, justaddcrayons | **winnable** → v4.E |
+| leprechaun coloring pages | 4,400 (Mar 40,500) | 5 Pinterest pins, iStock, 2 small blogs | **winnable** → v4.E |
+| easter bunny coloring pages | 6,600 (Mar 33,100) | 6 Pinterest pins, a bare PDF, 2 blogs | **winnable** → v4.F |
+| earth day coloring pages | 5,400 (Apr 60,500) | 6 Pinterest pins, 2 bare PDFs, littlebins | **winnable** → v4.F |
+| axolotl coloring pages | 18,100 (May 22,200) | 6 Pinterest pins, a shop | **winnable** → v4.G |
+| groundhog day coloring pages | 1,300 (Feb 12,100) | 3 Pinterest, Etsy, but sets of 25 and 87 at #1/#4 | middling; too late for 2027 |
+| lunar new year coloring pages | 880 (Feb 8,100) | HP, ABCmouse, Crayola + Pinterest, Etsy | middling |
+| presidents day coloring pages | 720 (Feb 6,600) | mondaymandala, printabulls, TPT, Facebook | middling |
+| valentines day coloring pages | 27,100 (Feb 246,000) | Crayola, ABCmouse, TPT, mondaymandala 42 | hard |
+| heart coloring pages | 18,100 (Feb 49,500) | mondaymandala 60, homemade-gifts 64, ABCmouse | hard |
+| easter egg coloring pages | 9,900 (Mar 60,500) | ABCmouse 35, Crayola, homemade-gifts 46, mondaymandala 43 | hard |
+| spring coloring pages | 40,500 (Apr 201,000) | Crayola, ABCmouse 300+, mondaymandala 70 | hard |
+| mothers day coloring pages | 14,800 (May 135,000) | ABCmouse, Crayola, HP, mondaymandala 49 | hard |
+| dinosaur coloring pages | 40,500 | Crayola, ABCmouse, littlecolorables 400+ | hard |
+| capybara coloring pages | 12,100 | mondaymandala 50, sketchjoy 40, coloringbunny 36 | hard |
+| martin luther king coloring pages | 1,900 (Jan 18,100) | Crayola, mondaymandala, blogs | skipped: real-person portraits |
+
+**Narrow terms inside existing hubs (for v4.C):** puppy 18,100 (own hub candidate), cute dog
+2,900, cute puppy 2,900, realistic dog 880, breeds (golden retriever 1,600, German shepherd
+1,600, dachshund 1,900, husky 1,300, corgi 1,300, pug 1,300); dragon: cute 1,600, realistic
+1,300, scary 260; princess: fairy princess 480, easy 320; monster truck: printable 1,600
+(the rest are branded trucks, skipped).
+
+**Learning:** for this site, Pinterest-held page 1s on holidays with a sharp peak are the
+opening; the big-volume evergreen and holiday heads are owned by sets of 35–400 pages.
+
+## 2026-12-11 — v4.K: page titles renamed to searched names
+
+**Status:** active · **Review:** 28 d after deploy
+
+**Change:** five Bible story pages keep their URLs but take the name people search
+(Google Ads US / mo via DataForSEO, 2026-12-11): Daniel and the Lions → Daniel in the
+Lions' Den (720), Jonah and the Big Fish → Jonah and the Whale (1,000), Jesus Is
+Baptized → Baptism of Jesus (390), Jesus Calls the Fishermen → Fishers of Men (210),
+Jesus and Thomas → Doubting Thomas (110). PDF titles rebuilt to match.
+
+**Hypothesis:** single-subject pages already reach the top 10 for their exact noun
+("princess castle coloring page" pos 4, "king david coloring sheet" pos 8, GSC
+2026-11-01 → 12-10); matching the title to the searched name earns impressions on
+these terms.
+
+**Measure:** GSC impressions and position per renamed URL, before (pull the 28-day baseline on deploy day) and after.
 
 **Result:** *(fill on review day)*
 **Learning:** *(fill on review day)*

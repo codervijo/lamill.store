@@ -110,12 +110,12 @@ export const collections: Collection[] = [
         preview: "/printables/david-and-goliath.png", file: "/printables/david-and-goliath.png", pdf: "/printables/david-and-goliath.pdf", width: 1152, height: 1536,
       },
       {
-        id: "daniel", slug: "daniel-and-the-lions", title: "Daniel and the Lions Coloring Page", passage: "Daniel 6",
+        id: "daniel", slug: "daniel-and-the-lions", title: "Daniel in the Lions’ Den Coloring Page", passage: "Daniel 6",
         blurb: "Daniel sits safe in the lions’ den while the lions sleep and an angel stands beside him.",
         preview: "/printables/daniel-and-the-lions.webp", file: "/printables/daniel-and-the-lions.png", pdf: "/printables/daniel-and-the-lions.pdf", width: 1024, height: 1536,
       },
       {
-        id: "jonah", slug: "jonah-and-the-big-fish", title: "Jonah and the Big Fish Coloring Page", passage: "Jonah 1–2",
+        id: "jonah", slug: "jonah-and-the-big-fish", title: "Jonah and the Whale Coloring Page", passage: "Jonah 1–2",
         blurb: "Jonah inside the big fish, deep under the sea.",
         preview: "/printables/jonah-and-the-big-fish.png", file: "/printables/jonah-and-the-big-fish.png", pdf: "/printables/jonah-and-the-big-fish.pdf", width: 1152, height: 1536,
       },
@@ -125,7 +125,7 @@ export const collections: Collection[] = [
         preview: "/printables/jesus-as-a-boy-in-the-temple.webp", file: "/printables/jesus-as-a-boy-in-the-temple.png", pdf: "/printables/jesus-as-a-boy-in-the-temple.pdf", width: 1024, height: 1536,
       },
       {
-        id: "baptism", slug: "jesus-is-baptized", title: "Jesus Is Baptized Coloring Page", passage: "Matthew 3",
+        id: "baptism", slug: "jesus-is-baptized", title: "Baptism of Jesus Coloring Page", passage: "Matthew 3",
         blurb: "John baptizes Jesus in the Jordan River as a dove comes down from heaven.",
         preview: "/printables/jesus-is-baptized.webp", file: "/printables/jesus-is-baptized.png", pdf: "/printables/jesus-is-baptized.pdf", width: 1024, height: 1536,
       },
@@ -449,7 +449,7 @@ export const collections: Collection[] = [
         preview: "/printables/road-to-emmaus.webp", file: "/printables/road-to-emmaus.png", pdf: "/printables/road-to-emmaus.pdf", width: 1024, height: 1536,
       },
       {
-        id: "jesus-and-thomas", slug: "jesus-and-thomas", title: "Jesus and Thomas Coloring Page", passage: "John 20",
+        id: "jesus-and-thomas", slug: "jesus-and-thomas", title: "Doubting Thomas: Jesus and Thomas Coloring Page", passage: "John 20",
         blurb: "Jesus shows his hands to Thomas, who kneels in amazement.",
         preview: "/printables/jesus-and-thomas.webp", file: "/printables/jesus-and-thomas.png", pdf: "/printables/jesus-and-thomas.pdf", width: 1024, height: 1536,
       },
@@ -475,7 +475,7 @@ export const collections: Collection[] = [
         preview: "/printables/jesus-with-open-arms.webp", file: "/printables/jesus-with-open-arms.png", pdf: "/printables/jesus-with-open-arms.pdf", width: 1024, height: 1536,
       },
       {
-        id: "fishermen", slug: "jesus-and-the-fishermen", title: "Jesus Calls the Fishermen Coloring Page", passage: "Luke 5",
+        id: "fishermen", slug: "jesus-and-the-fishermen", title: "Fishers of Men: Jesus Calls the Fishermen Coloring Page", passage: "Luke 5",
         blurb: "Jesus calls from the shore to two fishermen whose boat and nets are overflowing with fish.",
         preview: "/printables/jesus-and-the-fishermen.webp", file: "/printables/jesus-and-the-fishermen.png", pdf: "/printables/jesus-and-the-fishermen.pdf", width: 1024, height: 1536,
       },
